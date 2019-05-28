@@ -3,6 +3,6 @@ Welcome to the io_pdx_mesh wiki!
 
 #### Contents
 [[Setup-and-installation]]  
-[[Maya]  
+[[Maya]]  
 [[Blender]]  
-[[FAQ]  
+[[FAQ]]  
