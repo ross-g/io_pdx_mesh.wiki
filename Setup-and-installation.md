@@ -4,7 +4,7 @@ Click here to view the [latest relase](https://github.com/ross-g/io_pdx_mesh/rel
 #### Maya Installation
 * Go to your Maya user scripts path. (eg on Windows: `C:\Users\...\Documents\maya\scripts`)  
 * Extract the contents of the zip file directly into this path.  
-[[/images/maya/setup_01.png|Unzipped files]]
+[[/images/maya/setup_01.PNG|Unzipped files]]
 * Start Maya and change the `Command Line` to Python by clicking the label.  
 [[/images/maya/setup_02.png|Command line]]
 * Then use the command `import io_pdx_mesh` to launch the tool.  
