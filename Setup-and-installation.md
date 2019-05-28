@@ -9,6 +9,11 @@ Click here to view the [latest relase](https://github.com/ross-g/io_pdx_mesh/rel
 * (you can highlight this and use the middle-mouse button to drag that command into a shelf button to save it)  
 
 #### Blender Installation
-* Start Blender and open the `User Preferences` panel, switch to the `Add-ons` tab.  
-* Select `Install Add-on from file` and pick the zip file you have downloaded.  
-* Enable the add-on and you should now see a new tab in the `Tool Shelf` of the `3D View`.  
+* Start Blender and open the `User Preferences` panel.  
+![](/images/blender/setup_01.png)
+* Switch to the `Add-ons` tab and select `Install Add-on from file`. Pick the zip file you have downloaded.  
+![](/images/blender/setup_02.png)
+* Tick the checkbox to enable the add-on and you should see a new tab in the `Tool Shelf` of the `3D View`. (`View > Tool Shelf` if you have it closed)  
+![](/images/blender/setup_03.png)
+* The `Tool Shelf` will now have a `PDX Blender Tools` tab.
+![](/images/blender/setup_04.png)
