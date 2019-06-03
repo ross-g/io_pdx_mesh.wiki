@@ -7,7 +7,7 @@ Click here to view the [latest relase](https://github.com/ross-g/io_pdx_mesh/rel
 [[/images/maya/setup_01.PNG|Unzipped files]]
 * Start Maya and change the `Command Line` to Python by clicking the label.  
 [[/images/maya/setup_02.png|Command line]]
-* Then use the command `import io_pdx_mesh` to launch the tool.  
+* Then use the command `import io_pdx_mesh;reload(io_pdx_mesh)` to launch the tool.  
 [[/images/maya/setup_03.png|Command]]
 * You can highlight this command and use the middle-mouse button to drag it into a shelf button to save it.  
 * The tool window will now open.
