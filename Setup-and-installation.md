@@ -23,3 +23,8 @@ From Maya 2022 onwards, instead use the command `import importlib,io_pdx_mesh;im
 [[/images/blender/setup_03.png|Enabled add-on]]
 * The `Tool Shelf` will now have a `PDX Blender Tools` tab.  
 [[/images/blender/tool_ui_01.png|Tool panel]]
+
+#### Bugfixes branch
+You can also download the [work-in-progress version](https://github.com/ross-g/io_pdx_mesh/archive/bugfixes.zip) (bugfixes branch) if you want to, but caveats apply as obviously this contains ongoing changes and isn't always guaranteed to work!
+
+The link above will download the latest bugfix version of the tool and can be installed into Maya or Blender as normal.
